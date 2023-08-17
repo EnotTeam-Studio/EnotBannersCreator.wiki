@@ -7,3 +7,11 @@
 * [Instalation]()
 * [Economy]()
 
+### Configuration
+* [Database]()
+* [Localization (Lang)]()
+* [Banners]()
+  * [Commands]()
+  * [Rotatable Banners]()
+  * [Crafting (Buying)]()
+  * [Premade Banners]()
