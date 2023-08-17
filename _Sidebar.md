@@ -8,7 +8,7 @@
 * [Economy]()
 
 ### Configuration
-* [Database]()
+* [Database](https://github.com/EnotTeam-Studio/EnotBannersCreator/wiki/Database)
 * [Localization (Lang)]()
 * [Banners]()
   * [Commands]()
