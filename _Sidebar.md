@@ -4,8 +4,8 @@
 [Main Page]()
 
 ### Instalation
-* [Instalation]()
-* [Economy]()
+* [Instalation](https://github.com/EnotTeam-Studio/EnotBannersCreator/wiki/Instalation)
+* [Economy](https://github.com/EnotTeam-Studio/EnotBannersCreator/wiki/Economy)
 
 ### Configuration
 * [Database](https://github.com/EnotTeam-Studio/EnotBannersCreator/wiki/Database)
